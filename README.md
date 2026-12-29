@@ -6,6 +6,8 @@ without a person's click. Angry customers never get a draft: they go straight to
 
 The shop, **Maison Verdane**, its customers and all emails here are fictional.
 
+**Live:** https://inbox-triage-approval.onrender.com (free hosting: the first visit can take a minute)
+
 ## What it looks like
 
 ![A customer asks how to return a pan: the email, the prepared reply, and the documents it is based on](docs/screens/draft.jpg)
@@ -14,7 +16,7 @@ The shop, **Maison Verdane**, its customers and all emails here are fictional.
 |---|---|---|
 | ![An upset customer gets no prepared reply](docs/screens/angry.jpg) | ![The same emails in Slack](docs/screens/slack.jpg) | ![Correcting a draft on a phone](docs/screens/thread-phone.jpg) |
 
-These are screens of the public demo, running on a laptop. Gmail, Slack and the Sheet are stand-ins there. The replies to the sample emails were written in advance, and a simple program answers new ones.
+These are screens of the live demo. Gmail, Slack and the Sheet are stand-ins there. The replies to the sample emails were written in advance, and a simple program answers new ones.
 
 ## How it works
 
@@ -97,17 +99,19 @@ python3.11 -m venv .venv && .venv/bin/pip install -e '.[dev]'
 The first start downloads the search model (240 MB). Open http://127.0.0.1:8020 and sign in with any name and the password
 `sandbox-admin`.
 
-### The public demo
+### The live demo
 
-The same program with sample data, made for visitors: everybody gets a private copy without signing up, and it is deleted after
-30 minutes without use. Visitors can write to the shop, press the Slack buttons and correct a draft in the mailbox. Without an AI key, new emails are
+https://inbox-triage-approval.onrender.com runs the same program with sample data, made for visitors: everybody gets a private copy
+without signing up, and it is deleted after 30 minutes without use. Visitors can write to the shop, press the Slack buttons and correct a draft in the mailbox. Without an AI key, new emails are
 sorted by word lists and answered with sentences copied from the documents.
+
+To run it yourself:
 
 ```bash
 .venv/bin/python -m demo.live
 ```
 
-Open http://127.0.0.1:8052. It fits a free server with 512 MB of memory; [`render.yaml`](render.yaml) is ready for Render. With
+Open http://127.0.0.1:8052. It fits a free server with 512 MB of memory; [`render.yaml`](render.yaml) has the settings for Render. With
 `ANTHROPIC_API_KEY` set, Claude does the work, and all visitors together can spend at most `DEMO_DAILY_USD` per day (1 dollar).
 
 ## Set up for a client
@@ -175,7 +179,8 @@ It sorts the 30 emails and judges each draft against the written criteria in [`t
 Goals: 90% sorted correctly, 70% of drafts usable with at most one sentence changed. A second AI call gives the first
 judgement. Read `docs/evaluation.md` yourself before quoting a number.
 
-Also not tried yet: a live Gmail mailbox, a live Slack workspace, a live Sheet, and the Docker build.
+Also not tried yet: a live Gmail mailbox, a live Slack workspace and a live Sheet. The Docker image is built and tested on GitHub, but a full
+client installation with `docker compose` has not been run.
 
 ## Handover
 
