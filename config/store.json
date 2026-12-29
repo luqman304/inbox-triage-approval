@@ -1,0 +1,20 @@
+{
+  "sample_data": true,
+  "business": {"name": "Maison Verdane", "what": "an online shop for cookware and tableware, shipping from Lyon, France"},
+  "timezone": "Europe/Paris",
+  "team_language": "English",
+  "models": {"sort": "claude-haiku-5-5", "draft": "claude-opus-5-6"},
+  "drafting": true,
+  "sign_off": {"fr": "Bien à vous,\nL'équipe Maison Verdane", "en": "Kind regards,\nThe Maison Verdane team"},
+  "labels": {
+    "refund_request": "Triage/Refund request",
+    "order_status": "Triage/Order status",
+    "complaint": "Triage/Complaint",
+    "product_question": "Triage/Product question",
+    "spam": "Triage/Spam",
+    "other": "Triage/Other"
+  },
+  "urgent_label": "Triage/Urgent",
+  "always_hold": ["avocat", "tribunal", "mise en demeure", "porter plainte", "dgccrf", "signal conso", "inadmissible", "honteux", "scandaleux", "lawyer", "legal action", "small claims", "chargeback", "disgusted", "unacceptable", "furious"],
+  "minutes_per_email_before": null
+}

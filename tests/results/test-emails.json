@@ -1,0 +1,8 @@
+{
+ "note": "Run against the local sandbox. The AI is a stand-in that knows the expected answers, so this checks the flow and the rules, not the quality of sorting or writing.",
+ "emails": 30,
+ "drafts_waiting": 21,
+ "held_for_a_person": 4,
+ "spam_archived": 4,
+ "sent_automatically": 0
+}

@@ -1,0 +1,6 @@
+- Answer the question in the first sentence. Then give the steps, if there are any.
+- Short sentences. Between 40 and 120 words.
+- Friendly and calm. No exclamation marks, no emoji, no "we are thrilled".
+- French: use "vous".
+- Use the customer's first name if they signed with it. Otherwise "Hello," or "Bonjour,".
+- Apologise once if something went wrong. Do not explain at length.

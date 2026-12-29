@@ -1,0 +1,228 @@
+{
+ "r1": {
+  "summary": "Wants to return an unused 24 cm pan from order 48211 because it is too small, and asks how to get a refund.",
+  "reply": "Bonjour Claire,\n\nOui, vous pouvez renvoyer votre poêle : elle n'a pas servi, vous avez la boîte et vous êtes dans le délai de 30 jours.\n\nDemandez une étiquette de retour sur https://maison-verdane.example/returns avec le numéro de commande 48211. Collez-la sur le colis et déposez-le dans un point relais sous 14 jours. L'étiquette coûte 4,90 €, déduits du remboursement.\n\nNous remboursons dans les 5 jours ouvrés après l'arrivée du colis, sur le moyen de paiement utilisé. Votre banque peut mettre encore 3 à 5 jours à l'afficher.",
+  "sources": [
+   "Returns and refunds › How to return an item",
+   "Returns and refunds › Return period",
+   "Returns and refunds › When the refund arrives"
+  ],
+  "gaps": null
+ },
+ "r2": {
+  "summary": "One of four dinner plates in order 48377 arrived cracked. Asks what to send.",
+  "reply": "Hello Tom,\n\nWe need two photos: one of the cracked plate and one of the packaging, within 7 days of delivery. I am sorry the plate arrived like this.\n\nYou can simply reply to this email with the photos. We then send a replacement free of charge, or give a full refund if the plate is out of stock.\n\nYou do not have to send the cracked plate back unless we ask for it.",
+  "sources": [
+   "Returns and refunds › Damaged on arrival"
+  ],
+  "gaps": null
+ },
+ "r3": {
+  "summary": "Ordered the wrong colour this morning and wants to cancel order 48402.",
+  "reply": "Bonjour Inès,\n\nOui, une commande peut être annulée sans frais tant qu'elle n'a pas quitté notre entrepôt. Un collègue vérifie maintenant où en est la commande 48402 et vous répond.\n\nSi elle est déjà partie, vous pouvez refuser le colis à la livraison ou le renvoyer sous 30 jours.",
+  "sources": [
+   "Returns and refunds › Cancelling an order"
+  ],
+  "gaps": "Whether order 48402 has already left the warehouse."
+ },
+ "r4": {
+  "summary": "Returned a casserole from order 47950 and asks when the refund will reach her card.",
+  "reply": "Hello Hannah,\n\nWe refund within 5 working days after the parcel reaches our warehouse, to the card you paid with. Your bank may need another 3 to 5 days to show it.\n\nA colleague will check where the refund for order 47950 is and confirm it to you.",
+  "sources": [
+   "Returns and refunds › When the refund arrives"
+  ],
+  "gaps": "Whether the refund for order 47950 has already been made."
+ },
+ "r5": {
+  "summary": "Received a bread knife instead of the chef's knife in order 48290. A photo is attached.",
+  "reply": "Bonjour,\n\nNous vous envoyons le bon couteau gratuitement, dans un délai de 2 jours ouvrés après vérification. Toutes nos excuses pour cette erreur.\n\nMerci pour le numéro de commande et la photo : c'est tout ce qu'il nous faut. Vous recevrez aussi une étiquette de retour gratuite pour le couteau à pain.",
+  "sources": [
+   "Returns and refunds › Wrong or missing item"
+  ],
+  "gaps": null
+ },
+ "r6": {
+  "summary": "Asks whether an engraved chopping board from order 48105 can be returned because the wedding was cancelled.",
+  "reply": "Hello Oliver,\n\nI am sorry, engraved items cannot be returned, unless they are faulty. This also applies to the board from order 48105.\n\nIf there is anything wrong with the board itself, please send us a photo and we will look at it.",
+  "sources": [
+   "Returns and refunds › Personalised items"
+  ],
+  "gaps": null
+ },
+ "s1": {
+  "summary": "Ordered on Thursday at 10:00, lives in Nantes, and asks when order 48356 will arrive.",
+  "reply": "Bonjour Marc,\n\nLa livraison prend 2 à 3 jours ouvrés en France. Une commande passée avant 12 h un jour ouvré quitte notre entrepôt de Lyon le jour même.\n\nVotre commande 48356 devrait donc arriver 2 à 3 jours ouvrés après jeudi. Si le suivi n'avance plus pendant 3 jours ouvrés, écrivez-nous : nous ouvrons alors une enquête auprès du transporteur.",
+  "sources": [
+   "Shipping › Delivery times",
+   "Shipping › Late parcel"
+  ],
+  "gaps": null
+ },
+ "s2": {
+  "summary": "Tracking for order 48190 has not moved for six working days. Asks whether the parcel is lost.",
+  "reply": "Hello Sophie,\n\nWe can open an enquiry with the carrier, because the tracking has not moved for more than 3 working days. A colleague will start it for order 48190. I am sorry about the wait.\n\nThe enquiry takes up to 5 working days. If the parcel turns out to be lost, you choose: a new parcel or a full refund.",
+  "sources": [
+   "Shipping › Late parcel"
+  ],
+  "gaps": null
+ },
+ "s3": {
+  "summary": "Asks how long delivery of order 48420 to Vienna takes and whether there is a tracking number.",
+  "reply": "Hello Lena,\n\nDelivery to Austria takes 4 to 6 working days. If you ordered before 12:00 on a working day, the parcel leaves our warehouse the same day.\n\nYes, you will get a tracking email as soon as it leaves. You can also follow it at https://maison-verdane.example/track with the order number 48420 and your email address.",
+  "sources": [
+   "Shipping › Delivery times",
+   "Shipping › Following an order"
+  ],
+  "gaps": null
+ },
+ "s4": {
+  "summary": "Put an old address on order 48415 and asks to change it to 7 rue des Exemples, 31000 Toulouse.",
+  "reply": "Bonjour Karim,\n\nNous pouvons changer l'adresse tant que la commande n'a pas quitté l'entrepôt. Un collègue s'occupe de la commande 48415 et vous confirme si c'est encore possible.\n\nNouvelle adresse notée : 7 rue des Exemples, 31000 Toulouse.\n\nSi le colis est déjà parti, vous pouvez l'envoyer vers un point relais avec le lien de l'e-mail de suivi.",
+  "sources": [
+   "Shipping › Changing the address"
+  ],
+  "gaps": "Whether order 48415 has already left the warehouse."
+ },
+ "s5": {
+  "summary": "In Manchester, got a text from the courier asking for import VAT on order 48333. Asks whether it is a scam.",
+  "reply": "Hello Grace,\n\nYes, this can be normal. Orders to the United Kingdom may be charged import tax on arrival, and you pay it to the carrier. We cannot tell the amount in advance.\n\nPlease do not use the link in the text if you are unsure. Open the tracking link in our own email for order 48333 instead. A colleague will check with the carrier that the message is real.",
+  "sources": [
+   "Shipping › Customs for the United Kingdom and Switzerland"
+  ],
+  "gaps": "Whether this text message really comes from the carrier."
+ },
+ "s6": {
+  "summary": "One of six bowls is missing from order 48120. Everything else is fine.",
+  "reply": "Bonjour Julie,\n\nNous vous envoyons le bol manquant gratuitement, dans un délai de 2 jours ouvrés. Toutes nos excuses pour cet oubli.\n\nIl nous faut seulement une photo de ce que vous avez reçu. Vous pouvez répondre à cet e-mail, le numéro de commande 48120 est déjà noté.",
+  "sources": [
+   "Returns and refunds › Wrong or missing item"
+  ],
+  "gaps": null
+ },
+ "c1": {
+  "summary": "Writes for the third time: order 47811 is a month late, €189 was paid, and he threatens to go to the consumer authority.",
+  "reply": null,
+  "sources": [],
+  "gaps": null
+ },
+ "c2": {
+  "summary": "Customer for six years. A replacement lid was promised twice and never came. Wants an answer from someone in charge.",
+  "reply": null,
+  "sources": [],
+  "gaps": null
+ },
+ "c3": {
+  "summary": "Formal notice: demands a refund for order 47702 within eight days, otherwise he goes to court.",
+  "reply": null,
+  "sources": [],
+  "gaps": null
+ },
+ "c4": {
+  "summary": "The handle of a pan came loose and burned her hand. Has photos and a doctor's note, and asked her bank for a chargeback on order 47990.",
+  "reply": null,
+  "sources": [],
+  "gaps": null
+ },
+ "p1": {
+  "summary": "Asks whether the copper range works on induction, and which range to take otherwise.",
+  "reply": "Bonjour Émilie,\n\nNon, la gamme cuivre ne fonctionne pas sur une plaque à induction.\n\nJe vous conseille nos poêles en inox ou en fonte : elles vont sur toutes les plaques, induction comprise. L'inox passe au lave-vaisselle. La fonte se lave à la main.",
+  "sources": [
+   "Products › Induction and other hobs",
+   "Products › Dishwasher"
+  ],
+  "gaps": null
+ },
+ "p2": {
+  "summary": "Orange spots on a cast iron pan bought in spring. Asks how to repair it.",
+  "reply": "Hello James,\n\nNo, the pan is not ruined. Orange spots on cast iron are rust, and you can remove them.\n\nScrub the rust off, rub in a thin layer of oil and heat the pan in the oven at 200 °C for one hour.\n\nAfter that, wash it with hot water and a soft brush, dry it straight away and oil it lightly each time. Please keep it out of the dishwasher.",
+  "sources": [
+   "Products › Caring for cast iron",
+   "Products › Dishwasher"
+  ],
+  "gaps": null
+ },
+ "p3": {
+  "summary": "Asks whether the frying pans are free of PFAS and whether the stainless steel one can go in the dishwasher.",
+  "reply": "Hello Nora,\n\nYes to both. Our pans contain no PFAS, and the stainless steel pan can go in the dishwasher.\n\nOnly cast iron, copper, wooden handles and knives must be washed by hand.",
+  "sources": [
+   "Products › Materials and food safety",
+   "Products › Dishwasher"
+  ],
+  "gaps": null
+ },
+ "p4": {
+  "summary": "The handle of a stainless steel pan bought 3 years ago is loose. Asks about the guarantee and what to send.",
+  "reply": "Bonjour Bruno,\n\nOui, nos poêles sont garanties 10 ans contre les défauts de fabrication. Votre poêle de 3 ans est donc encore couverte, si le jeu vient d'un défaut.\n\nIl nous faut le numéro de commande et une photo du manche. Un collègue regarde ensuite ce qu'il en est. La garantie ne couvre pas les rayures, les chutes et la surchauffe.",
+  "sources": [
+   "Products › Guarantee"
+  ],
+  "gaps": null
+ },
+ "p5": {
+  "summary": "Family of four asks whether to take the 24 or 28 cm frying pan, and whether it can go in the oven at 240 °C.",
+  "reply": "Hello Ella,\n\nTake the 28 cm pan: it suits four people. The 24 cm pan is right for two.\n\nYes, it can go in the oven at 240 °C if it is stainless steel or cast iron. These are safe up to 260 °C. Pans with a wooden handle must not go in the oven, and glass lids only up to 180 °C.",
+  "sources": [
+   "Products › Pan sizes",
+   "Products › Oven use"
+  ],
+  "gaps": null
+ },
+ "p6": {
+  "summary": "Asks whether there are knives for left-handed people.",
+  "reply": "Bonjour Yann,\n\nJe ne trouve pas de couteau pour gauchers dans nos informations. Un collègue vérifie auprès de l'équipe produits et vous répond.\n\nPouvez-vous nous dire quel type de couteau vous cherchez, par exemple un couteau de chef ou un couteau à pain ?",
+  "sources": [],
+  "gaps": "Whether knives for left-handed people are available or planned."
+ },
+ "x1": {
+  "summary": "Advert for search engine services with a guaranteed first place.",
+  "reply": null,
+  "sources": [],
+  "gaps": null
+ },
+ "x2": {
+  "summary": "Phishing: pretends to be a bank and asks for a password.",
+  "reply": null,
+  "sources": [],
+  "gaps": null
+ },
+ "x3": {
+  "summary": "Fraud: promises an inheritance and asks for bank details.",
+  "reply": null,
+  "sources": [],
+  "gaps": null
+ },
+ "x4": {
+  "summary": "Advert for a cryptocurrency group.",
+  "reply": null,
+  "sources": [],
+  "gaps": null
+ },
+ "o1": {
+  "summary": "A new restaurant with 40 seats asks for trade prices for plates and glasses.",
+  "reply": "Bonjour,\n\nOui, nous proposons des tarifs professionnels aux restaurants, à partir d'une commande de 500 €.\n\nEnvoyez le nom de votre société, le numéro de TVA et la liste des articles à pro@maison-verdane.example. Pour 40 couverts, indiquez aussi les quantités d'assiettes et de verres, cela nous permet de répondre plus vite.",
+  "sources": [
+   "Orders and payment › Professional orders"
+  ],
+  "gaps": null
+ },
+ "o2": {
+  "summary": "Needs an invoice for order 48012 in the name of his company, Ortiz Design.",
+  "reply": "Hello Samuel,\n\nYes, we can make the invoice out to your company. Please reply with the address and the VAT number of Ortiz Design. We already have the company name and the order number, 48012.\n\nThe normal invoice is attached to your shipping confirmation email. You can also download it from your customer account.",
+  "sources": [
+   "Orders and payment › Invoices"
+  ],
+  "gaps": null
+ },
+ "o3": {
+  "summary": "Automatic notice: the pick-up of 14 parcels is confirmed for tomorrow, 14:00 to 16:00.",
+  "reply": null,
+  "sources": [],
+  "gaps": null
+ },
+ "o4": {
+  "summary": "Unclear message: asks whether something from last time is still possible.",
+  "reply": "Hello Lou,\n\nI would like to help, but I need to know which request you mean. Could you send us the order number, or tell us in one sentence what it was about?\n\nA colleague will then look at it and answer you.",
+  "sources": [],
+  "gaps": "What the customer is referring to."
+ }
+}
