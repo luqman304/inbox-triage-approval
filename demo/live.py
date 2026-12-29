@@ -5,6 +5,7 @@
 With ANTHROPIC_API_KEY set, the real AI handles what visitors write. DEMO_DAILY_USD limits all visitors together, until the server restarts, so set a limit at Anthropic as well.
 """
 
+import atexit
 import base64
 import html
 import itertools
@@ -31,6 +32,7 @@ from triage.desk import Refused
 from triage.knowledge import Knowledge
 from triage.look import e, table, tag
 
+from . import known
 from .rooms import Page, Room, Rooms
 from .simple_writer import write
 
@@ -259,11 +261,18 @@ def create(folder: Path, url: str, knowledge: Knowledge, key: str = "", daily_us
     return rooms, prepare
 
 
+def setup(url: str) -> tuple[Rooms, Callable[[], None]]:
+    folder = Path(tempfile.mkdtemp(prefix="triage-demo-"))
+    atexit.register(shutil.rmtree, folder, ignore_errors=True)
+    knowledge = Knowledge(settings.load({"DATA_DIR": tempfile.mkdtemp()}).knowledge, os.environ.get("FASTEMBED_CACHE", ""), os.environ.get("SEARCH_MODEL_FOLDER", ""))
+    return create(folder, url, knowledge, os.environ.get("ANTHROPIC_API_KEY", ""), float(os.environ.get("DEMO_DAILY_USD", "1")))
+
+
 def main() -> None:
     port = int(os.environ.get("PORT", "8052"))
     url = (os.environ.get("PUBLIC_URL") or os.environ.get("RENDER_EXTERNAL_URL") or f"http://127.0.0.1:{port}").rstrip("/")
-    knowledge = Knowledge(settings.load({"DATA_DIR": tempfile.mkdtemp()}).knowledge, os.environ.get("FASTEMBED_CACHE", ""), os.environ.get("SEARCH_MODEL_FOLDER", ""))
-    rooms, prepare = create(Path(tempfile.mkdtemp(prefix="triage-demo-")), url, knowledge, os.environ.get("ANTHROPIC_API_KEY", ""), float(os.environ.get("DEMO_DAILY_USD", "1")))
+    known.use(known.load())
+    rooms, prepare = setup(url)
     threading.Thread(target=prepare, daemon=True).start()
     print(f"Open {url}", flush=True)
     uvicorn.run(rooms, host="0.0.0.0" if os.environ.get("PORT") else "127.0.0.1", port=port, log_level="warning", proxy_headers=True, forwarded_allow_ips="*")

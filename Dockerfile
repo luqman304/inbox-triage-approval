@@ -25,6 +25,11 @@ FROM app AS demo
 COPY sandbox ./sandbox
 COPY tests/emails.json ./tests/emails.json
 COPY demo ./demo
+USER root
+RUN python -m compileall -q src sandbox demo && mkdir ready && chown app ready
+USER app
+# What a slow server would have to compute at every start.
+RUN python -m demo.known
 ENV PORT=10000
 EXPOSE 10000
 CMD ["python", "-m", "demo.live"]
