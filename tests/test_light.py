@@ -21,6 +21,7 @@ def test_same_words_and_same_vectors(tmp_path):
     original = TextEmbedding(MODEL, cache_dir=cache, threads=4)
     source = Path(original.model._model_dir)
     prepare(source, tmp_path)
+    assert {f.stat().st_mode & 0o777 for f in tmp_path.iterdir()} == {0o644}  # another user must be able to read them
     light, words = LightModel(tmp_path, 4), Tokenizer.from_file(str(source / "tokenizer.json"))
     words.enable_truncation(128), words.no_padding()
     sections = [p for text in settings.load({"DATA_DIR": "/tmp"}).knowledge.values() for p in text.split("\n\n")]
